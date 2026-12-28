@@ -1,0 +1,6 @@
+onnxruntime
+opencv-python-headless
+pypdfium2
+pyyaml
+numpy
+pillow
